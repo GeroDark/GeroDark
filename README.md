@@ -27,49 +27,6 @@ Mi enfoque no es solo programar pantallas, sino entender el proceso del negocio,
 
 ---
 
-## Proyecto principal en desarrollo
-
-### NexoERP
-
-**NexoERP** es mi proyecto principal actualmente en desarrollo.
-
-Es un sistema web empresarial orientado a la gestión interna de pequeñas y medianas empresas, construido con enfoque modular para organizar información, procesos y operaciones desde una plataforma centralizada.
-
-Repositorio:
-
-[NexoERP](https://github.com/GeroDark/NexoERP)
-
-### Objetivo del proyecto
-
-Construir un sistema tipo ERP modular que permita gestionar áreas internas de una empresa, empezando por módulos base como:
-
-- Empresas.
-- Contactos.
-- Procesos.
-- Documentos.
-- Tareas.
-- Seguimiento operativo.
-- Usuarios y permisos.
-- Paneles administrativos.
-
-El objetivo final es que NexoERP funcione como una base sólida para crear soluciones empresariales adaptables a distintos negocios.
-
-### Enfoque técnico
-
-El proyecto está siendo desarrollado con una arquitectura pensada para crecimiento progresivo, validación por fases y funcionamiento comprobable en entorno local.
-
-Tecnologías principales:
-
-- Python
-- Django
-- SQL
-- HTML
-- CSS
-- Bootstrap
-- Git y GitHub
-- IA aplicada al desarrollo
-
----
 
 ## Experiencia destacada
 
@@ -269,4 +226,3 @@ Mi objetivo es aportar en equipos donde se valore la capacidad de entender probl
 
 Soy un desarrollador orientado a crear soluciones prácticas para empresas, con base en Python/Django, análisis de procesos, automatización e inteligencia artificial aplicada al desarrollo.
 
-Mi proyecto principal actual es **NexoERP**, una plataforma empresarial modular en desarrollo que representa mi enfoque profesional: construir sistemas reales, ordenados, escalables y útiles para la gestión interna de negocios.
